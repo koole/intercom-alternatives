@@ -32,6 +32,7 @@ Product | Open Source | Free hosted plan | Slack<br>Required
 [Peeve](https://peeve.ai) | ❌ | ❌ | ❎
 [Pure Chat](https://purechat.com/) | ❌ | ✅ | ❎
 [Qualified](https://www.qualified.com) | ❌ | ❌ | ❎
+[Respondo](https://respondo.ai) | ❌ | ❌ | ❎
 [Rocket.Chat](https://rocket.chat/) | ✅ | ❌ | ❎
 [Slaask](https://get.slaask.com/) | ❌ | ❌ | ☑️
 [Smallchat](https://small.chat/) | ❌ | ✅ | ☑️
